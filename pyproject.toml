@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "acme-data-pipelines"
-version = "0.3.7"
+version = "0.3.8"
 description = "Airflow DAGs for Acme analytics + ML feature backfill"
 authors = ["Acme Data Platform <data@acmeworkflow.example>"]
 license = "MIT"
