@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "acme-data-pipelines"
+version = "0.3.7"
+description = "Airflow DAGs for Acme analytics + ML feature backfill"
+authors = ["Acme Data Platform <data@acmeworkflow.example>"]
+license = "MIT"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+apache-airflow = "^2.10.0"
+apache-airflow-providers-snowflake = "^5.7.0"
+apache-airflow-providers-postgres = "^5.13.0"
+dbt-snowflake = "^1.8.0"
+pydantic = "^2.9.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.0"
+ruff = "^0.7.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
