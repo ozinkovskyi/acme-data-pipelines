@@ -29,3 +29,7 @@ For hourly/15-min DAGs, extract uses a `WHERE completed_at >= NOW() - INTERVAL '
 - **Don't COPY directly from source to destination without staging.** S3 stage is the audit trail.
 - **Don't put business logic in Python; put it in SQL.** Easier to debug, runs in the warehouse where the data is, no per-row roundtrips.
 - **Don't mark a task "success" before the data is queryable.** The MERGE step must be the last task in the chain — the readiness contract is "DAG green = data queryable".
+
+## Migration to dbt for transformations (planned)
+
+The SQL files under `dags/sql/` are growing. Migration target: dbt project under `transforms/`, with Airflow `DbtRunOperator` invoking it. Tracked in OPS-2055.
